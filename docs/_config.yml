@@ -2,6 +2,7 @@ title: Smart Turtle
 description: Dokumentasi tugas besar Robotika Medis, kontrol turtlesim dengan keyboard memakai ROS 2 Jazzy
 lang: id
 theme: just-the-docs
+permalink: pretty
 color_scheme: tubes
 url: ""
 
