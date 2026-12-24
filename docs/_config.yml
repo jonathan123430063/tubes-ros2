@@ -1,0 +1,42 @@
+title: Smart Turtle
+description: Dokumentasi tugas besar Robotika Medis, kontrol turtlesim dengan keyboard memakai ROS 2 Jazzy
+lang: id
+theme: just-the-docs
+color_scheme: tubes
+url: ""
+
+search_enabled: true
+search:
+  heading_level: 2
+  previews: 3
+heading_anchors: true
+back_to_top: true
+back_to_top_text: "Kembali ke atas"
+enable_copy_code_button: true
+
+footer_content: "Tugas Besar Robotika Medis, Teknik Biomedis ITERA, 2026."
+
+callouts_level: quiet
+callouts:
+  note:
+    title: Catatan
+    color: blue
+  important:
+    title: Penting
+    color: purple
+  warning:
+    title: Kendala
+    color: red
+  highlight:
+    color: yellow
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
