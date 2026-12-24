@@ -9,9 +9,9 @@ Tugas besar ini dikerjakan oleh tiga orang mahasiswa Program Studi Teknik Biomed
 
 | No | Nama | NIM | Peran |
 |---|---|---|---|
-| 1 | NAMA ANGGOTA 1 | NIM | Peran |
-| 2 | NAMA ANGGOTA 2 | NIM | Peran |
-| 3 | NAMA ANGGOTA 3 | NIM | Peran |
+| 1 | Jonathan Gilbert Ry | 123430063 | Menyusun *package* ROS 2 dan menyiapkan lingkungan Ubuntu (WSL 2): kode *node*, *build*, pengujian, dan *screenshot* |
+| 2 | Wangga Firza Illahi Fasya | 123430029 | Menjelaskan kode kedua *node* dan memeriksa bagian pendahuluan terhadap spesifikasi tugas |
+| 3 | Rendi Prayoga | 123430127 | Menelaah dokumentasi terhadap rubrik penilaian dan merapikan tampilan situs |
 
 ## Informasi tugas
 
