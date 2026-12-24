@@ -52,7 +52,7 @@ class KeyboardPublisher(Node):
                 self.get_logger().info('Keluar dari kontrol keyboard')
                 rclpy.shutdown()
                 return
-            perintah = PETA_TOMBOL.get(tombol.lower())
+            perintah = PETA_TOMBOL.get(tombol if len(tombol) > 1 else tombol.lower())
             if perintah is None:
                 continue
             pesan = String()
