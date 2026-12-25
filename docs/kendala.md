@@ -58,7 +58,7 @@ Agar tidak berulang, tambahkan baris itu ke `~/.bashrc` (lihat [halaman 3.2]({{ 
 
 ## 5. Salah mengganti nama pengguna Linux
 
-**Gejala.** Setelah mengganti nama pengguna, *prompt*. menampilkan nama yang salah (`NAMABARU`), dan nama grup masih nama lama.
+**Gejala.** Setelah mengganti nama pengguna, *prompt* menampilkan nama yang salah (`NAMABARU`), dan nama grup masih nama lama.
 
 **Penyebab.** Perintah contoh memuat kata `NAMABARU` sebagai tempat pengisian nama, tetapi kata itu diketik apa adanya.
 
