@@ -40,7 +40,7 @@ Perintah ini juga membuat folder `test/` berisi pengujian gaya penulisan bawaan.
 <package format="3">
   <name>smart_turtle</name>
   <version>0.1.0</version>
-    <description>Kontrol kura-kura turtlesim lewat keyboard memakai dua node ROS 2: publisher keyboard dan subscriber pengendali.</description>
+  <description>Kontrol kura-kura turtlesim lewat keyboard memakai dua node ROS 2: publisher keyboard dan subscriber pengendali.</description>
   <maintainer email="email@example.com">Kelompok Tubes Robotika Medis</maintainer>
   <license>MIT</license>
 
@@ -79,23 +79,9 @@ install_scripts=$base/lib/smart_turtle
 
 ## Membangun package
 
-Setelah kedua berkas *node* ada, bangun *package*-nya:
+*Package* dibangun setelah kedua berkas *node* dibuat di [halaman 3.3]({{ "/langkah/buat-node/" | relative_url }}).
 
-```bash
-cd ~/ros2_ws
-colcon build --packages-select smart_turtle
-source install/setup.bash
-```
-
-*Build* yang berhasil diakhiri dengan baris `Finished <<< smart_turtle` dan `Summary: 1 package finished`. Periksa bahwa kedua perintah terdaftar:
-
-```bash
-ros2 pkg executables smart_turtle
-```
-
-Keluarannya memuat `smart_turtle keyboard_publisher` dan `smart_turtle turtle_controller`.
-
-Supaya terminal baru langsung mengenal *package* ini, tambahkan ke `~/.bashrc`:
+Setelah *build* pertama berhasil, tambahkan baris berikut ke `~/.bashrc` supaya terminal baru langsung mengenal *package* ini:
 
 ```bash
 echo "source ~/ros2_ws/install/setup.bash" >> ~/.bashrc
