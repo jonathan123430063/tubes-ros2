@@ -21,3 +21,7 @@ Tugas besar ini dikerjakan oleh tiga orang mahasiswa Program Studi Teknik Biomed
 | Program studi | Teknik Biomedis, ITERA |
 | Judul | Smart Turtle: kontrol turtlesim dengan keyboard memakai ROS 2 |
 | Tahun | 2026 |
+
+## Catatan penyusunan
+
+Selama mengerjakan tugas ini kami memakai alat bantu *AI*: Claude untuk menyusun kode dan halaman dokumentasi, dan alat *AI* lain oleh sebagian anggota untuk menjelaskan kode serta menelaah dokumentasi. Perintah di Ubuntu dijalankan dan diuji di laptop anggota kelompok (Windows 11, WSL 2, Ubuntu 24.04). Setiap anggota bertanggung jawab atas bagian yang ia kerjakan dan bisa menjelaskannya.
