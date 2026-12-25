@@ -36,10 +36,11 @@ Perintah ini juga membuat folder `test/` berisi pengujian gaya penulisan bawaan.
 
 ```xml
 <?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
   <name>smart_turtle</name>
   <version>0.1.0</version>
-  <description>Kontrol kura-kura turtlesim lewat keyboard memakai dua node ROS 2.</description>
+    <description>Kontrol kura-kura turtlesim lewat keyboard memakai dua node ROS 2: publisher keyboard dan subscriber pengendali.</description>
   <maintainer email="email@example.com">Kelompok Tubes Robotika Medis</maintainer>
   <license>MIT</license>
 
