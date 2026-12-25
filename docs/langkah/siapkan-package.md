@@ -28,8 +28,6 @@ ros2 pkg create smart_turtle --build-type ament_python --license MIT --node-name
 | `--node-name keyboard_publisher` | Membuat berkas awal `keyboard_publisher.py` dan mendaftarkannya sebagai perintah |
 | `--dependencies ...` | Pustaka yang dipakai: `rclpy` (klien Python ROS 2), `std_msgs` (pesan teks), `geometry_msgs` (pesan `Twist`), dan `turtlesim` (pesan `Pose`) |
 
-Perintah ini juga membuat folder `test/` berisi pengujian gaya penulisan bawaan. Folder itu tidak kami pakai, sehingga tidak muncul di struktur akhir pada [bagian 4]({{ "/struktur-folder/" | relative_url }}).
-
 ## Berkas konfigurasi
 
 `package.xml` mendeskripsikan *package* dan ketergantungannya:
