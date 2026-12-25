@@ -36,7 +36,7 @@ Semua masalah di bawah ini benar-benar kami temui selama pengerjaan, bukan conto
 
 ## 3. Package not found
 
-**Gejala.** `ros2 run belajar_ros penerima` menghasilkan `Package 'belajar_ros' not found`, padahal *build* sudah berhasil. Hal yang sama bisa terjadi pada `smart_turtle`.
+**Gejala.** `ros2 run smart_turtle turtle_controller` menghasilkan `Package 'smart_turtle' not found`, padahal *build* sudah berhasil.
 
 **Penyebab.** Terminal itu dibuka sebelum `source install/setup.bash` ditambahkan ke `~/.bashrc`, sehingga ia belum mengenal *package* yang baru dibangun.
 
