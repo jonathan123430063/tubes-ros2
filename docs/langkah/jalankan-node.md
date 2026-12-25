@@ -45,19 +45,19 @@ ros2 run smart_turtle keyboard_publisher
 Tiap tombol yang ditekan menghasilkan satu baris log di terminal 3, misalnya (angka panjang di depan adalah waktu, jadi nilainya akan berbeda di komputer lain):
 
 ```
-[INFO] [1798131706.710191545] [keyboard_publisher]: Kirim perintah: maju
+[INFO] [1798184061.785345786] [keyboard_publisher]: Kirim perintah: maju
 ```
 
 Terminal 2 mencatat penerimaannya:
 
 ```
-[INFO] [1798131706.712345678] [turtle_controller]: Perintah diterima: maju
+[INFO] [1798184061.785429214] [turtle_controller]: Perintah diterima: maju
 ```
 
 Kura-kura di jendela *turtlesim* lalu bergerak. Tekan `3` sebelum `W` untuk berjalan lebih cepat. Biarkan kura-kura menuju dinding tanpa menekan apa-apa lagi: ia berhenti sendiri kira-kira satu satuan sebelum tepi, dan terminal 2 mencetak peringatan:
 
 ```
-[WARN] [1798131711.312611061] [turtle_controller]: Dekat dinding, kura-kura berhenti otomatis
+[WARN] [1798184064.968501738] [turtle_controller]: Dekat dinding, kura-kura berhenti otomatis
 ```
 
 Putar kura-kura dengan `A` atau `D` sampai menjauhi dinding, lalu tekan `W` lagi, dan ia bisa berjalan kembali.
