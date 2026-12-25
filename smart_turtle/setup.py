@@ -13,7 +13,7 @@ setup(
     install_requires=['setuptools'],
     zip_safe=True,
     maintainer='Kelompok Tubes Robotika Medis',
-    maintainer_email='email@example.com',
+    maintainer_email='jonathan.123430063@student.itera.ac.id',
     description='Kontrol kura-kura turtlesim lewat keyboard memakai dua node ROS 2.',
     license='MIT',
     entry_points={
