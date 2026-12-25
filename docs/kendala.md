@@ -22,9 +22,9 @@ Semua masalah di bawah ini benar-benar kami temui selama pengerjaan, bukan conto
 
 **Gejala.** Perintah seperti `ros2 pkg create ...` menghasilkan `The term 'ros2' is not recognized as the name of a cmdlet`. Perintah `cat > berkas << 'EOF'` menghasilkan `The '<' operator is reserved for future use`. Di arah sebaliknya, mengetik `wsl -d Ubuntu-24.04` di dalam Ubuntu menghasilkan `Command 'wsl' not found`, dan mengetik `sudo` di PowerShell menghasilkan pesan bahwa *sudo* dinonaktifkan.
 
-**Penyebab.** Windows Terminal membuka PowerShell dan Ubuntu dalam jendela yang mirip, sehingga perintah tertempel di shell yang salah.
+**Penyebab.** Windows Terminal membuka PowerShell dan Ubuntu dalam jendela yang mirip, sehingga perintah tertempel di *shell* yang salah.
 
-**Solusi.** Lihat bentuk prompt sebelum menempelkan perintah. Prompt `PS C:\Users\...>` berarti PowerShell, sedangkan `nama@KOMPUTER:~$` berarti Ubuntu. Untuk membuka Ubuntu, klik panah kecil di sebelah tombol `+` dan pilih **Ubuntu-24.04**. Perintah `wsl` hanya dikenal di PowerShell, dan perintah `ros2`, `colcon`, serta `sudo` hanya berlaku di Ubuntu.
+**Solusi.** Lihat bentuk *prompt* sebelum menempelkan perintah. *Prompt* `PS C:\Users\...>` berarti PowerShell, sedangkan `nama@KOMPUTER:~$` berarti Ubuntu. Untuk membuka Ubuntu, klik panah kecil di sebelah tombol `+` dan pilih **Ubuntu-24.04**. Perintah `wsl` hanya dikenal di PowerShell, dan perintah `ros2`, `colcon`, serta `sudo` hanya berlaku di Ubuntu.
 
 ## 2. Baris hasil ikut dijalankan sebagai perintah
 
@@ -50,7 +50,7 @@ Agar tidak berulang, tambahkan baris itu ke `~/.bashrc` (lihat [halaman 3.2]({{ 
 
 ## 4. Node tidak mati setelah Ctrl + Z
 
-**Gejala.** Setelah menekan Ctrl + Z di terminal *node*, muncul tulisan `Stopped` dan prompt kembali, tetapi proses masih tersangkut di latar.
+**Gejala.** Setelah menekan Ctrl + Z di terminal *node*, muncul tulisan `Stopped` dan *prompt* kembali, tetapi proses masih tersangkut di latar.
 
 **Penyebab.** Ctrl + Z menangguhkan proses. Yang menghentikan program adalah Ctrl + C.
 
@@ -58,7 +58,7 @@ Agar tidak berulang, tambahkan baris itu ke `~/.bashrc` (lihat [halaman 3.2]({{ 
 
 ## 5. Salah mengganti nama pengguna Linux
 
-**Gejala.** Setelah mengganti nama pengguna, prompt menampilkan nama yang salah (`NAMABARU`), dan nama grup masih nama lama.
+**Gejala.** Setelah mengganti nama pengguna,*prompt* menampilkan nama yang salah (`NAMABARU`), dan nama grup masih nama lama.
 
 **Penyebab.** Perintah contoh memuat kata `NAMABARU` sebagai tempat pengisian nama, tetapi kata itu diketik apa adanya.
 
