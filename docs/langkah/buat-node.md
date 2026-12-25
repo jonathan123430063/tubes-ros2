@@ -242,3 +242,73 @@ cd ~/ros2_ws
 colcon build --packages-select smart_turtle
 source install/setup.bash
 ```
+
+## Tanya Jawab Kode
+
+### Gambaran besar
+
+**1. Apa tugas masing-masing *node*?**
+`keyboard_publisher` membaca tombol dari terminal dan mengirimnya sebagai kata perintah. `turtle_controller` menerima perintah itu, menggerakkan kura-kura, dan menghentikannya kalau mau menabrak dinding.
+
+**2. Siapa pengirim, penerima, dan apa isi tiap *topic*?**
+
+| *Topic* | Pengirim | Penerima | Isi |
+|---|---|---|---|
+| `keyboard_command` | `keyboard_publisher` | `turtle_controller` | `String`, misalnya `maju` |
+| `turtle1/cmd_vel` | `turtle_controller` | `turtlesim` | `Twist`, yaitu kecepatan lurus dan putar |
+| `turtle1/pose` | `turtlesim` | `turtle_controller` | `Pose`; yang dipakai `x`, `y`, dan `theta` |
+
+**3. Mengapa dibuat dua *node*?**
+Supaya tugasnya terpisah: satu *node* mengurus tombol, satu lagi mengurus gerak. Kalau nanti *keyboard* diganti *joystick*, `turtle_controller` tidak perlu diubah selama perintahnya sama. Tugas ini juga mensyaratkan minimal satu *publisher* dan satu *subscriber*.
+
+### keyboard_publisher.py
+
+**4. Apa isi `PETA_TOMBOL`?**
+Isinya pasangan tombol dan kata perintah, misalnya `w` untuk `maju`, `a` untuk `kiri`, dan spasi untuk `berhenti`.
+
+**5. Untuk apa `tty.setcbreak` dan `pulihkan_terminal`?**
+Supaya tombol langsung terbaca tanpa Enter dan hurufnya tidak muncul di layar. Terminal biasa menunggu Enter dulu. Di akhir, `pulihkan_terminal` mengembalikan `pengaturan_lama` agar terminal normal lagi.
+
+**6. Seberapa sering `baca_tombol` dipanggil?**
+50 kali per detik, karena *timer* berjalan tiap 0,02 detik.
+
+**7. Apa guna `select.select` di awal `baca_tombol`?**
+Untuk mengecek apakah ada tombol yang ditekan. Kalau tidak ada, fungsi langsung `return`, jadi program tidak diam menunggu di `os.read`.
+
+**8. Bagaimana tombol panah ditangani?**
+`POLA_TOMBOL` membaca urutan seperti `\x1b[A` sebagai satu tombol utuh. `lower()` hanya dipakai untuk tombol satu karakter, jadi urutan panah tidak berubah dan bisa ditemukan di `PETA_TOMBOL`.
+
+**9. Baris mana yang mengirim pesan?**
+
+```python
+pesan = String()
+pesan.data = perintah
+self.pub.publish(pesan)
+```
+
+Baris pertama membuat pesan kosong, baris kedua mengisinya dengan kata perintah, dan `publish` mengirimnya ke `keyboard_command`.
+
+### turtle_controller.py
+
+**10. Apa saja dua *subscriber* dan satu *publisher*-nya?**
+*Node* ini menerima `String` dari `keyboard_command` lewat `terima_perintah` dan `Pose` dari `turtle1/pose` lewat `terima_pose`. Melalui `pub_cmd`, ia mengirim `Twist` ke `turtle1/cmd_vel`.
+
+**11. Apa isi `Twist`?**
+`linear.x` diisi `arah_maju * kecepatan`: positif untuk maju, negatif untuk mundur. `angular.z` diisi `arah_belok * putaran` hanya selama waktu belok: positif ke kiri, negatif ke kanan.
+
+**12. Apa yang terjadi saat `a` ditekan sekali?**
+`arah_belok` diisi `1.0` dan `belok_sampai` diisi waktu sekarang ditambah `DURASI_BELOK`. Kura-kura berputar ke kiri sekitar 0,3 detik. Kalau sedang maju, geraknya jadi melengkung.
+
+**13. Apa arti dua angka di `MODE_KECEPATAN`?**
+Angka pertama untuk kecepatan lurus, angka kedua untuk kecepatan putar.
+
+**14. Apa tugas `terlalu_dekat_dinding`?**
+Tugasnya mengecek apakah kura-kura sudah dekat tepi dan sedang menuju ke sana. Di `x = 10.5` menghadap kanan, posisinya sudah lewat batas 10,0889. Jadi saat ditekan maju, `arah_maju` dibuat nol, muncul peringatan, dan kura-kura tetap diam. Mundur dan belok masih bisa.
+
+**15. Mengapa perlu `turtle1/pose`?**
+Untuk tahu posisi dan arah kura-kura. Kalau dibuang, `self.pose` terus `None`, fungsi cek dinding selalu `False`, dan kura-kura tidak berhenti otomatis lagi.
+
+### Bebas
+
+**16. Bagian mana yang paling mungkin salah?**
+Menurut kami bagian tombol panah. Dulu `lower()` dipakai untuk semua tombol, sehingga `\x1b[A` menjadi `\x1b[a` dan panah tidak terbaca. Itu sudah diperbaiki. Sisa kelemahannya, `os.read` mengambil paling banyak 32 *byte*, jadi kalau lebih dari sepuluh tombol panah menumpuk, satu urutan bisa terpotong. Di simulasi (bukan ROS 2), panah kiri ke-11 terbaca `kanan`.
