@@ -5,6 +5,12 @@ nav_order: 5
 
 # Struktur Folder Package
 
+Pasang paket `tree` terlebih dahulu dengan perintah berikut di terminal Ubuntu, cukup sekali saja:
+
+```bash
+sudo apt install -y tree
+```
+
 Gambar berikut adalah hasil perintah `tree` pada folder *package*:
 
 ```bash
