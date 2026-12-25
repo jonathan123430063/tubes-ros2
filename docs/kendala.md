@@ -14,7 +14,7 @@ Semua masalah di bawah ini benar-benar kami temui selama pengerjaan, bukan conto
 | 3 | `Package '...' not found` | Terminal belum memuat hasil *build* |
 | 4 | *Node* tidak mati setelah Ctrl + Z | Ctrl + Z menangguhkan proses, bukan menghentikannya |
 | 5 | Salah mengganti nama pengguna Linux | Teks contoh `NAMABARU` ikut diketik apa adanya |
-| 6 | Lupa kata sandi Linux | `sudo` menolak kata sandi yang salah |
+| 6 | Lupa kata sandi Linux | Kata sandi lupa atau salah ketik |
 | 7 | `tree: command not found` | Paket `tree` belum terpasang |
 | 8 | Gambar RQT graph terlalu kecil | Grafik tidak otomatis memenuhi jendela |
 
