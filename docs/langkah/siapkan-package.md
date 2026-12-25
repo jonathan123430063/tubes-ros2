@@ -39,7 +39,9 @@ ros2 pkg create smart_turtle --build-type ament_python --license MIT --node-name
   <name>smart_turtle</name>
   <version>0.1.0</version>
   <description>Kontrol kura-kura turtlesim lewat keyboard memakai dua node ROS 2: publisher keyboard dan subscriber pengendali.</description>
-  <maintainer email="email@example.com">Kelompok Tubes Robotika Medis</maintainer>
+  <maintainer email="jonathan.123430063@student.itera.ac.id">Jonathan Gilbert Ry</maintainer>
+  <maintainer email="wangga.123430029@student.itera.ac.id">Wangga Firza Illahi Fasya</maintainer>
+  <maintainer email="rendi.123430127@student.itera.ac.id">Rendi Prayoga</maintainer>
   <license>MIT</license>
 
   <depend>rclpy</depend>
