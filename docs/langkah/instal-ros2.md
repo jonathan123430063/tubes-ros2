@@ -15,7 +15,7 @@ Jalankan di **PowerShell sebagai administrator** (klik kanan menu Start, pilih T
 wsl --install -d Ubuntu-24.04
 ```
 
-Restart komputer kalau diminta. Saat Ubuntu terbuka pertama kali, ia meminta nama pengguna dan kata sandi Linux. Kata sandi tidak tampil saat diketik, itu normal.
+*Restart* komputer kalau diminta. Saat Ubuntu terbuka pertama kali, ia meminta nama pengguna dan kata sandi Linux. Kata sandi tidak tampil saat diketik, itu normal.
 
 Pastikan distribusinya memakai WSL versi 2:
 
@@ -27,7 +27,7 @@ Kolom `VERSION` untuk `Ubuntu-24.04` harus bernilai `2`.
 
 ## Langkah 2. Atur locale
 
-Mulai dari sini semua perintah dijalankan di **terminal Ubuntu** (prompt berbentuk `nama@KOMPUTER:~$`). Ubuntu bisa dibuka dari panah di sebelah tombol `+` di Windows Terminal, atau lewat `wsl -d Ubuntu-24.04` dari PowerShell.
+Mulai dari sini semua perintah dijalankan di **terminal Ubuntu** (*prompt* berbentuk `nama@KOMPUTER:~$`). Ubuntu bisa dibuka dari panah di sebelah tombol `+` di Windows Terminal, atau lewat `wsl -d Ubuntu-24.04` dari PowerShell.
 
 ```bash
 sudo apt update && sudo apt install -y locales
