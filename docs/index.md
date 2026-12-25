@@ -47,6 +47,6 @@ Keyboard --> keyboard_publisher --[keyboard_command]--> turtle_controller --[tur
 
 ## Hasil
 
-![RQT graph yang menampilkan tiga node dan empat topik]({{ "/assets/images/rqt-graph.png" | relative_url }})
+![RQT graph yang menampilkan tiga node dan tiga topik]({{ "/assets/images/rqt-graph.png" | relative_url }})
 
 *RQT graph saat sistem berjalan: dua node buatan kami dan turtlesim.*
