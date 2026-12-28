@@ -33,6 +33,7 @@ Keyboard --> keyboard_publisher --[keyboard_command]--> turtle_controller --[tur
 | [3. Langkah Pembuatan]({{ "/langkah/" | relative_url }}) | Instalasi ROS 2, menyiapkan *package*, membuat *node*, menjalankan *node* |
 | [4. Struktur Folder]({{ "/struktur-folder/" | relative_url }}) | *Screenshot* pohon folder *package* |
 | [5. RQT Graph]({{ "/rqt-graph/" | relative_url }}) | *Screenshot* RQT *graph* dengan kedua *node* berjalan |
+| [Hasil Uji dan Keterbatasan]({{ "/pengujian/" | relative_url }}) | Hasil pengujian tombol dan batas dinding, serta keterbatasan sistem |
 | [6. Kendala dan Solusi]({{ "/kendala/" | relative_url }}) | Masalah yang kami temui selama pengerjaan dan cara mengatasinya |
 
 ## Lingkungan yang dipakai
