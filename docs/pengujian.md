@@ -20,7 +20,7 @@ Data berasal dari *log* `keyboard_publisher` (perintah dikirim) dan `turtle_cont
 | `2` | Mode normal (lurus 1,5; putar 1,5) | `[INFO] [1798428569.061690522] [keyboard_publisher]: Kirim perintah: normal`<br>`[INFO] [1798428569.062295878] [turtle_controller]: Perintah diterima: normal` (sesi 1: 2 kali, sesi 2: 1 kali) | teramati di *log* |
 | `3` | Mode cepat (lurus 2,5; putar 2,0) | `[INFO] [1798428570.701740819] [keyboard_publisher]: Kirim perintah: cepat`<br>`[INFO] [1798428570.702097589] [turtle_controller]: Perintah diterima: cepat` (sesi 1: 2 kali, sesi 2: 1 kali) | teramati di *log* |
 | `Q` | *Node* `keyboard_publisher` keluar | `[INFO] [1798428810.828280458] [keyboard_publisher]: Keluar dari kontrol keyboard` (sesi 1: 0 kali, sesi 2: 1 kali) | teramati di *log* |
-| Maju ke arah dinding | Peringatan muncul dan gerak lurus berhenti | `[WARN] [1798428562.166647584] [turtle_controller]: Dekat dinding, kura-kura berhenti otomatis` (sesi 1: 6 kali, sesi 2: 6 kali) | teramati di *log* |
+| Bergerak (maju atau mundur) menuju dinding | Peringatan muncul dan gerak lurus berhenti | `[WARN] [1798428562.166647584] [turtle_controller]: Dekat dinding, kura-kura berhenti otomatis` (sesi 1: 6 kali, sesi 2: 6 kali) | teramati di *log* |
 
 Catatan penguji: pada uji kedua, peringatan dinding pertama terjadi karena posisi awal kura-kura dekat dinding dari uji sebelumnya.
 
