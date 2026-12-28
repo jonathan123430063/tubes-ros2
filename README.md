@@ -1,5 +1,15 @@
 # Tubes Robotika Medis: Kontrol Turtlesim dengan Keyboard (ROS 2 Jazzy)
 
+**Dokumentasi online:** https://jonathan123430063.github.io/tubes-ros2/
+
+Tugas Besar Robotika Medis, Teknik Biomedis ITERA.
+
+| Nama | NIM |
+|---|---|
+| Jonathan Gilbert Ry | 123430063 |
+| Wangga Firza Illahi Fasya | 123430029 |
+| Rendi Prayoga | 123430127 |
+
 Package ROS 2 `smart_turtle` berisi dua node yang saling berkirim data lewat topik:
 
 | Node | Peran | Topik |
@@ -28,4 +38,4 @@ ros2 run smart_turtle keyboard_publisher   # terminal 3 (harus aktif saat meneka
 
 Tombol: `W`/`S` maju/mundur, `A`/`D` belok, spasi berhenti, `1`/`2`/`3` kecepatan, `Q` keluar.
 
-Dokumentasi lengkap ada di folder `docs/`.
+Dokumentasi lengkap (langkah instalasi, struktur folder, RQT graph, kendala dan solusi) ada di situs: https://jonathan123430063.github.io/tubes-ros2/
